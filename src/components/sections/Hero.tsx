@@ -65,7 +65,7 @@ const handleMouseLeave = () => {
 >
   {/* Base Text */}
   <h1 className="text-[9vw] md:text-[10vw] font-black tracking-tighter leading-[0.88] text-[#111111] uppercase select-none">
-    Software
+    Soft
     <br />
     Engineer
   </h1>
