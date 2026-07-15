@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #F4F2EE; /* Warm off-white */
+    --text-primary: #111111;
+  }
+  
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] font-sans antialiased overflow-x-hidden selection:bg-black selection:text-white;
+  }
+}
+
+@layer utilities {
+  .tracking-tighter-max {
+    letter-spacing: -0.05em;
+  }
+}
+video {
+  mix-blend-mode: screen;
+  filter: contrast(1.2) brightness(1.15);
+}
