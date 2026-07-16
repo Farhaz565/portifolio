@@ -121,7 +121,7 @@ export const TechStack = () => {
               {/* Soft background glow */}
               <div className="absolute w-[200px] h-[200px] bg-white/5 rounded-full blur-[80px]"></div>
 
-              {CATEGORIES.map((cat, i) => {
+              {CATEGORIES.map((_, i) => {
                 const isActive = activeCategory === i;
                 const layerIndex = CATEGORIES.length - 1 - i;
                 const yPos = (layerIndex * -35) + 80;

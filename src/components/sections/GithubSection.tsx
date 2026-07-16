@@ -1,5 +1,3 @@
-import { motion } from 'framer-motion';
-
 const MOCK_REPOS = [
   { name: 'ASP.NET-Core-Microservices', stars: 124, fork: 32, language: 'C#' },
   { name: 'React-Clean-Architecture', stars: 89, fork: 12, language: 'TypeScript' },

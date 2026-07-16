@@ -74,7 +74,7 @@ export const Projects = () => {
 
       <div className="flex flex-col gap-16">
         <AnimatePresence>
-          {displayedProjects.map((project, i) => (
+          {displayedProjects.map((project) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 30, height: 0 }}

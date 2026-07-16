@@ -29,7 +29,7 @@ export const DeveloperEcosystem = () => {
   const containerRef = useRef<HTMLDivElement>(null);
   const itemsRef = useRef<(HTMLDivElement | null)[]>([]);
   const shouldReduceMotion = useReducedMotion();
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number>(0);
   const timeRef = useRef(0);
   const [scale, setScale] = useState(1);
   
@@ -164,7 +164,7 @@ export const DeveloperEcosystem = () => {
         {TOOLS.map((tool, idx) => (
           <div
             key={idx}
-            ref={(el) => (itemsRef.current[idx] = el)}
+            ref={(el) => { itemsRef.current[idx] = el; }}
             className="absolute flex items-center justify-center group pointer-events-auto cursor-pointer"
           >
             {/* Tooltip */}
