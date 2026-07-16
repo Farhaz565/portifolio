@@ -1,30 +1,43 @@
 import { motion } from 'framer-motion';
+import { DeveloperEcosystem } from '../ui/DeveloperEcosystem';
 
 export const About = () => {
   return (
-    <section id="about" className="py-32 border-t border-black/5">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <section id="about" className="py-16 border-t border-black/5 mt-16">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-black mb-8">
-            A blend of logic and <br />
-            <span className="text-black/40">visual design.</span>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-black mb-6">
+            Hey, I'm Farhaz.
           </h2>
-          <p className="text-xl text-black/70 font-light leading-relaxed mb-6">
-            I specialize in bridging the gap between robust backend architectures and beautiful, interactive frontend experiences. With a strong foundation in .NET and modern React, I build digital products that are both technically sound and visually stunning.
+          <p className="text-base md:text-lg text-black/70 font-light leading-relaxed mb-6">
+            I'm an MCA graduate and Full Stack Developer specializing in ASP.NET Core, React, and SQL Server. I enjoy solving real-world problems through clean code, scalable architectures, and modern web technologies.
           </p>
-          <p className="text-xl text-black/70 font-light leading-relaxed mb-10">
-            My philosophy revolves around minimalism, performance, and putting the user experience first.
+          <p className="text-base md:text-lg text-black/70 font-light leading-relaxed mb-8">
+            Currently learning Docker, Azure, and System Design.
           </p>
           
-          <div className="flex gap-4">
-            <a href="https://github.com" className="px-6 py-3 bg-black/5 rounded-full hover:bg-black/10 transition-colors text-sm font-medium text-black">GitHub</a>
-            <a href="https://linkedin.com" className="px-6 py-3 bg-black/5 rounded-full hover:bg-black/10 transition-colors text-sm font-medium text-black">LinkedIn</a>
-            <a href="https://twitter.com" className="px-6 py-3 bg-black/5 rounded-full hover:bg-black/10 transition-colors text-sm font-medium text-black">Twitter</a>
+          <div className="grid grid-cols-2 gap-3 mb-8">
+            <div className="bg-black/5 p-4 rounded-xl border border-black/5">
+               <h4 className="text-2xl font-black mb-1">10+</h4>
+               <p className="text-xs font-medium text-black/60 uppercase tracking-wide">Projects Built</p>
+            </div>
+            <div className="bg-black/5 p-4 rounded-xl border border-black/5">
+               <h4 className="text-2xl font-black mb-1">2+</h4>
+               <p className="text-xs font-medium text-black/60 uppercase tracking-wide">Years Learning</p>
+            </div>
+            <div className="bg-black/5 p-4 rounded-xl border border-black/5">
+               <h4 className="text-2xl font-black mb-1">200+</h4>
+               <p className="text-xs font-medium text-black/60 uppercase tracking-wide">DSA Problems Solved</p>
+            </div>
+            <div className="bg-black/5 p-4 rounded-xl border border-black/5">
+               <h4 className="text-2xl font-black mb-1">5+</h4>
+               <p className="text-xs font-medium text-black/60 uppercase tracking-wide">Tech Mastered</p>
+            </div>
           </div>
         </motion.div>
         
@@ -32,14 +45,10 @@ export const About = () => {
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
-          className="relative w-full aspect-square md:aspect-[4/3] lg:aspect-auto lg:h-full rounded-3xl overflow-hidden bg-black/5"
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
+          className="relative w-full max-w-md mx-auto lg:max-w-none"
         >
-          <img 
-            src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=1974&auto=format&fit=crop" 
-            alt="Farhaz Ahmad Workspace" 
-            className="w-full h-full object-cover grayscale opacity-90 hover:grayscale-0 transition-all duration-700"
-          />
+          <DeveloperEcosystem />
         </motion.div>
       </div>
     </section>

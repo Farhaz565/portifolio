@@ -4,11 +4,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 const navLinks = [
   { label: 'Home',        href: '#',             },
   { label: 'About',       href: '#about',        },
-  { label: 'Services',    href: '#services',     },
-  { label: 'Projects',    href: '#projects',    },
-  { label: 'Experience',  href: '#experience',    },
-  { label: 'Testimonials',href: '#testimonials',  },
-  { label: 'Contact',     href: '#contact',     },
+  { label: 'Tech Stack',  href: '#tech-stack',   },
+  { label: 'Experience',  href: '#experience',   },
+  { label: 'Projects',    href: '#projects',     },
+  { label: 'Case Studies',href: '#case-studies', },
+  { label: 'Resume',      href: '#resume',       },
+  { label: 'Contact',     href: '#contact',      },
 ];
 
 export const Navbar = () => {
@@ -71,7 +72,7 @@ export const Navbar = () => {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -16, scale: 0.95 }}
               transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-              className="fixed top-24 left-1/2 -translate-x-1/2 z-50 w-[280px] bg-[#111111] rounded-[28px] p-3 shadow-2xl pointer-events-auto overflow-hidden"
+              className="fixed top-24 left-1/2 -translate-x-1/2 z-50 w-full max-w-[260px] bg-[#111111] rounded-[28px] p-3 shadow-2xl pointer-events-auto overflow-hidden"
             >
               {/* Links */}
               <ul className="flex flex-col gap-0.5">
@@ -104,7 +105,9 @@ export const Navbar = () => {
               {/* Divider + CTA */}
               <div className="border-t border-white/10 mt-2 pt-3 px-1 pb-1">
                 <a
-                  href="mailto:hello@farhaz.dev"
+                  href="https://www.linkedin.com/messaging/compose/?recipient=farhaz-ahmad"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={close}
                   className="flex items-center justify-center gap-2 w-full bg-[#F4F2EE] text-[#111111] font-bold py-3.5 rounded-[18px] hover:opacity-90 active:scale-95 transition-all duration-200 text-sm"
                 >
